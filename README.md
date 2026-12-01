@@ -2,7 +2,6 @@
 
 TestGen AI is an automated, multi-agent QA framework designed to streamline and automate the entire software testing lifecycle. It bridges the gap between raw requirements and executable browser automation by analyzing Product Requirement Documents (PRDs/SRSs), building requirement models, generating test steps, executing test scripts, and compiling execution history.
 
----
 
 ## Key Features
 
